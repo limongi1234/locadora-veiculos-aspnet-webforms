@@ -1,0 +1,22 @@
+Ajustar o cadastro de veículos
+    Alteração 
+    Exclusão
+
+    Colocar pesquisa do veículo por marca
+    Listar veículos disponíveis
+
+    Listar veículos com devoluções vencidas
+   
+Na Locação
+    Selecionar primeiro o Cliente
+         Pesquisa por nome
+    Selecionar o veículo
+         Pesquisar por placa, modelo, ano de fabricação
+
+   
+    Colocar a tela de Login
+       Ter uma tela para gerenciar os usuários e suas senhas.
+
+
+  
+  

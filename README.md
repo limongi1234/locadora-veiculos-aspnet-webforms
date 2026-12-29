@@ -1,0 +1,70 @@
+# Locadora de Veículos — ASP.NET WebForms (C#)
+
+Sistema web de **locação de veículos** desenvolvido em **2012** como trabalho acadêmico do curso de **Ciência da Computação (Unifeso)**. Foi um dos meus primeiros sistemas completos em **C#**, e está publicado aqui como registro da minha trajetória com a plataforma .NET.
+
+> Na época, a solução e o namespace se chamavam `Rastreamento`; foram renomeados para `Locadora` para refletir o domínio do sistema. O restante do código foi mantido como estava.
+
+## Funcionalidades
+
+- **Login** de usuários e **administração de usuários** (cadastro, alteração de senha e exclusão)
+- **Clientes**: cadastro, alteração, exclusão e pesquisa por CPF, nome, RG ou telefone
+- **Veículos**: cadastro, alteração e exclusão, com marca (tabela própria), modelo, ano, fabricação e motor
+  - pesquisa por **marca**, **placa** e **modelo**
+  - listagem de veículos **disponíveis**, **alugados** e com **devolução vencida**
+- **Locação**: seleção do cliente, pesquisa e seleção do veículo, datas de locação e devolução
+- **Relatório** de clientes
+
+## Tecnologias
+
+- C# / .NET Framework 4.0
+- ASP.NET WebForms (páginas `.aspx` com code-behind, Master Page, controles DataGrid)
+- ADO.NET com OleDb
+- Microsoft Access (`.mdb`)
+- jQuery 1.4 e CSS
+
+## Estrutura
+
+```
+Locadora.sln
+Locadora/
+├── Login.aspx          Autenticação
+├── Menu.aspx           Menu principal
+├── Home.aspx           Cadastro e pesquisa de veículos
+├── Cliente.aspx        Cadastro e pesquisa de clientes
+├── Locacao.aspx        Registro de locações
+├── Relatorio.aspx      Relatório de clientes
+├── AdminUsuarios.aspx  Gerenciamento de usuários
+├── Conexao.cs          Caminho do banco de dados
+└── Site.Master         Layout base
+database/schema.sql     Estrutura do banco e dados fictícios
+PENDENCIAS.txt          Lista de melhorias anotadas na época
+```
+
+## Como executar
+
+Requisitos: Windows, Visual Studio com suporte a ASP.NET Framework e o provedor **Microsoft Jet OLEDB 4.0** (aplicação em 32 bits).
+
+1. Crie um banco Access vazio em `Locadora/App_Data/banco.mdb` e execute o script `database/schema.sql`.
+2. Abra `Locadora.sln` no Visual Studio e execute (IIS Express).
+3. Entre com o usuário fictício `ADMIN` / `admin`.
+
+> O banco de dados original não foi publicado porque continha dados pessoais. O script cria apenas a estrutura e alguns registros fictícios.
+
+## O que eu faria diferente hoje
+
+Este código representa o meu nível em 2012. Revisitando o projeto com a experiência atual, eu mudaria:
+
+| Hoje no projeto | Como eu faria agora |
+|---|---|
+| SQL montado por concatenação de strings (vulnerável a **SQL injection**) | Consultas parametrizadas ou um ORM (**Entity Framework Core**) |
+| Senhas armazenadas em texto puro | Hash com salt (PBKDF2/BCrypt) e ASP.NET Core Identity |
+| Regras de negócio e acesso a dados no code-behind das páginas | Camadas separadas (domínio, aplicação, infraestrutura), injeção de dependências e **SOLID** |
+| `try/catch` vazios que escondem erros | Tratamento de exceções e logging estruturado |
+| Microsoft Access e WebForms | ASP.NET Core (MVC ou API + front-end), SQL Server/PostgreSQL |
+| Sem testes | Testes unitários e de integração (xUnit) |
+
+Versões modernas desses conceitos estão em outros repositórios, como o [TesteTecnicoAvanade](https://github.com/limongi1234/TesteTecnicoAvanade) (microsserviços em .NET 8 com RabbitMQ e JWT) e o [minimal-aps](https://github.com/limongi1234/minimal-aps) (Minimal APIs, JWT e testes).
+
+## Autor
+
+**Renato Lemos** · [LinkedIn](https://www.linkedin.com/in/renato-lemos-limongi/) · [GitHub](https://github.com/limongi1234)

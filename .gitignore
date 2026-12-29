@@ -1,0 +1,10 @@
+bin/
+obj/
+Backup/
+*.suo
+*.user
+*.mdb
+*.ldb
+Thumbs.db
+.vs/
+.claude/
