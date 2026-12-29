@@ -11,7 +11,8 @@ namespace Locadora
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
+            // A página inicial leva direto para o login do sistema
+            Response.Redirect("~/Login.aspx");
         }
     }
 }
