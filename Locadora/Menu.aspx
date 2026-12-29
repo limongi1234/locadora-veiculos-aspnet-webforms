@@ -4,9 +4,9 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title></title>
+    <title>Locadora - Menu Principal</title>
 </head>
-<body background="fundo-locadora.png">
+<body>
     <form id="form1" runat="server">
     <p style="background-color: #008080">
         Bem vindo <asp:Label ID="lblnome" runat="server"></asp:Label>
@@ -28,6 +28,9 @@
         <asp:Button ID="btAdminUsuarios" runat="server" onclick="btAdminUsuarios_Click" 
             Text="AdminUsuarios" />
     
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+        <img src="fundo-locadora.png" alt="Locadora" style="max-width: 90%; height: auto;" />
     </div>
     </form>
     <p>
