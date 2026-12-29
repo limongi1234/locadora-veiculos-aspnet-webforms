@@ -28,7 +28,7 @@ Sistema web de **locação de veículos** desenvolvido em **2012** como trabalho
 Locadora.sln
 Locadora/
 ├── Login.aspx          Autenticação
-├── Menu.aspx           Menu principal
+├── Menu.aspx           Menu principal (fundo-locadora.png: ilustração própria)
 ├── Home.aspx           Cadastro e pesquisa de veículos
 ├── Cliente.aspx        Cadastro e pesquisa de clientes
 ├── Locacao.aspx        Registro de locações

@@ -69,6 +69,7 @@
     <Content Include="Locacao.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="Menu.aspx" />
+    <Content Include="fundo-locadora.png" />
     <Content Include="Relatorio.aspx" />
     <Content Include="Styles\Site.css" />
     <Content Include="Default.aspx" />

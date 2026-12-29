@@ -6,7 +6,7 @@
 <head runat="server">
     <title></title>
 </head>
-<body background="startimage-car-rental.png">
+<body background="fundo-locadora.png">
     <form id="form1" runat="server">
     <p style="background-color: #008080">
         Bem vindo <asp:Label ID="lblnome" runat="server"></asp:Label>
