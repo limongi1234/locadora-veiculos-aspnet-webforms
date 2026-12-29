@@ -2,7 +2,7 @@
 
 Sistema web de **locação de veículos** desenvolvido em **2012** como trabalho acadêmico do curso de **Ciência da Computação (Unifeso)**. Foi um dos meus primeiros sistemas completos em **C#**, e está publicado aqui como registro da minha trajetória com a plataforma .NET.
 
-> Na época, a solução e o namespace se chamavam `Rastreamento`; foram renomeados para `Locadora` para refletir o domínio do sistema. O restante do código foi mantido como estava.
+> O projeto começou com a ideia de ser um sistema de **rastreamento de veículos**, por isso a solução e o namespace se chamavam `Rastreamento`. Com o prazo da disciplina e o conhecimento que eu tinha na época, reduzi o escopo para a gestão da locação, que dava para entregar completa. Os nomes foram trocados para `Locadora` para refletir o que o sistema realmente faz; o restante do código foi mantido como estava.
 
 ## Funcionalidades
 
