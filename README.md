@@ -16,7 +16,7 @@ Sistema web de **locação de veículos** desenvolvido em **2012** como trabalho
 
 ## Tecnologias
 
-- C# / .NET Framework 4.0
+- C# / .NET Framework 4.8 (originalmente 4.0)
 - ASP.NET WebForms (páginas `.aspx` com code-behind, Master Page, controles DataGrid)
 - ADO.NET com OleDb
 - Microsoft Access (`.mdb`)
@@ -35,6 +35,7 @@ Locadora/
 ├── Relatorio.aspx      Relatório de clientes
 ├── AdminUsuarios.aspx  Gerenciamento de usuários
 ├── Conexao.cs          Caminho do banco de dados
+├── BancoDeDados.cs     Cria o banco Access com dados fictícios na primeira execução
 └── Site.Master         Layout base
 database/schema.sql     Estrutura do banco e dados fictícios
 PENDENCIAS.txt          Lista de melhorias anotadas na época
@@ -42,13 +43,14 @@ PENDENCIAS.txt          Lista de melhorias anotadas na época
 
 ## Como executar
 
-Requisitos: Windows, Visual Studio com suporte a ASP.NET Framework e o provedor **Microsoft Jet OLEDB 4.0** (aplicação em 32 bits).
+Requisitos: Windows e Visual Studio com a carga de trabalho **ASP.NET e desenvolvimento Web** (inclui o IIS Express e o .NET Framework 4.8).
 
-1. Crie um banco Access vazio em `Locadora/App_Data/banco.mdb` e execute o script `database/schema.sql`.
-2. Abra `Locadora.sln` no Visual Studio e execute (IIS Express).
-3. Entre com o usuário fictício `ADMIN` / `admin`.
+1. Abra `Locadora.sln` no Visual Studio (pelo arquivo `.sln`, não pela opção "Abrir Pasta").
+2. Pressione **F5**. O projeto roda no **IIS Express em 32 bits**, exigido pelo provedor Microsoft Jet OLEDB 4.0 do Access.
+3. Na primeira execução, o sistema cria `App_Data/banco.mdb` com a estrutura e dados fictícios (classe `BancoDeDados`), sem precisar do Microsoft Access.
+4. Acesse `/Login.aspx` e entre com o usuário fictício `ADMIN` / `admin`.
 
-> O banco de dados original não foi publicado porque continha dados pessoais. O script cria apenas a estrutura e alguns registros fictícios.
+> O banco de dados original não foi publicado porque continha dados pessoais. O script `database/schema.sql` documenta a mesma estrutura criada automaticamente.
 
 ## O que eu faria diferente hoje
 

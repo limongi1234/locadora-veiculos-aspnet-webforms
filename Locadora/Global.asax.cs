@@ -12,7 +12,8 @@ namespace Locadora
 
         void Application_Start(object sender, EventArgs e)
         {
-            // Code that runs on application startup
+            // Cria o banco de dados com dados fictícios na primeira execução
+            BancoDeDados.CriarSeNaoExistir();
 
         }
 

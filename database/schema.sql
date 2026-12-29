@@ -1,6 +1,6 @@
 -- Estrutura do banco usado pelo sistema (Microsoft Access, arquivo banco.mdb).
 -- O banco original não foi publicado porque continha dados pessoais.
--- Crie um banco.mdb vazio no Access e execute estas instruções (uma por vez, no modo SQL).
+-- O sistema cria este banco automaticamente na primeira execução (Locadora/BancoDeDados.cs).
 
 CREATE TABLE Marca (
     id        INTEGER PRIMARY KEY,
@@ -17,7 +17,7 @@ CREATE TABLE Veiculos (
 );
 
 CREATE TABLE Dados (
-    CPF               TEXT(14) PRIMARY KEY,
+    CPF               DOUBLE PRIMARY KEY,
     Nome              TEXT(100),
     Endereço          TEXT(150),
     Telefone          TEXT(20),
@@ -30,7 +30,7 @@ CREATE TABLE Locacao (
     numero        INTEGER PRIMARY KEY,
     data          DATETIME,
     dataDevolucao DATETIME,
-    id_cliente    TEXT(14) REFERENCES Dados(CPF)
+    id_cliente    DOUBLE REFERENCES Dados(CPF)
 );
 
 CREATE TABLE item_locacao (
